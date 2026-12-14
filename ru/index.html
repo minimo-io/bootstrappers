@@ -7,7 +7,8 @@
   <meta name="theme-color" content="#f5f4ec">
   <title>Полевой справочник для свободной жизни. — Bootstrappers</title>
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/guide.css">
+  <link rel="stylesheet" href="../assets/bootstrap-utilities-5.3.9.min.css?v=5">
+  <link rel="stylesheet" href="../assets/guide.css?v=5">
   <link rel="alternate" hreflang="en" href="../">
   <link rel="alternate" hreflang="es" href="../es/">
   <link rel="alternate" hreflang="fr" href="../fr/">
@@ -18,12 +19,12 @@
 <body id="top">
   <a class="skip-link" href="#main">Перейти к руководству</a>
   <header class="masthead">
-    <div class="page-frame flex items-center justify-between gap-4">
+    <div class="page-frame d-flex align-items-center justify-content-between gap-3">
       <a href="../ru/" class="wordmark">
         <img src="../assets/mark.svg" width="30" height="30" alt="">
         Bootstrappers<span aria-hidden="true">.</span>
       </a>
-      <div class="flex items-center gap-5">
+      <div class="masthead-controls d-flex align-items-center">
         <span class="eyebrow masthead-label">Независимый полевой справочник</span>
         <button type="button" class="small-control print-control" data-print hidden>
           <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg>
@@ -38,7 +39,7 @@
       <details class="contents" open>
         <summary class="eyebrow">Оглавление<span aria-hidden="true"></span></summary>
         <nav aria-label="Оглавление">
-          <a href="../ru/" class="rail-entry rail-preface" aria-current="page"><span class="folio" aria-hidden="true">↳</span>Предисловие</a><ol><li><a href="../ru/shelter/" class="rail-entry "><span class="folio" aria-hidden="true">01</span>Укрытие</a></li>
+          <a href="../ru/preface/" class="rail-entry rail-preface is-cover-current"><span class="folio" aria-hidden="true">↳</span>Предисловие</a><ol><li><a href="../ru/shelter/" class="rail-entry "><span class="folio" aria-hidden="true">01</span>Укрытие</a></li>
 <li><a href="../ru/energy/" class="rail-entry "><span class="folio" aria-hidden="true">02</span>Энергия</a><a href="../ru/energy/minimal-solar/" class="rail-entry rail-topic"><span class="folio" aria-hidden="true">↳</span>Минимальная солнечная установка</a></li>
 <li><a href="../ru/woodworking/" class="rail-entry "><span class="folio" aria-hidden="true">03</span>Работа с деревом</a></li>
 <li><a href="../ru/clothing/" class="rail-entry "><span class="folio" aria-hidden="true">04</span>Одежда</a></li>
@@ -57,15 +58,15 @@
       <p class="rail-note eyebrow">Всегда под рукой.</p>
     </aside>
 
-    <main id="main" class="min-w-0" tabindex="-1">
-      
+    <main id="main" class="guide-main" tabindex="-1">
+
       <section id="preface" class="preface" aria-labelledby="cover-title">
         <div class="cover">
           <div class="cover-copy">
             <p class="eyebrow cover-label"><span></span> Первое издание <span class="cover-divider">/</span> В работе</p>
             <h1 id="cover-title">Полевой справочник<br><em>для свободной жизни.</em></h1>
             <p class="cover-description">Укрытие, энергия, еда и навыки, чтобы жить по-своему. Карманное руководство для тех, кто ценит самостоятельность.</p>
-            <a class="start-button inline-flex items-center gap-3" href="../ru/energy/minimal-solar/">Начать чтение <span aria-hidden="true">↗</span></a>
+            <a class="start-button d-inline-flex align-items-center" href="../ru/energy/minimal-solar/">Начать чтение <span aria-hidden="true">↗</span></a>
           </div>
           <div class="cover-art" aria-hidden="true">
             <svg viewBox="0 0 390 370" fill="none">
@@ -95,7 +96,7 @@
       <section class="first-steps" aria-labelledby="first-steps-title">
         <div class="section-kicker eyebrow"><span>01 / Точка отсчёта</span><span></span></div>
         <h2 id="first-steps-title">Начни с самого нужного.</h2>
-        <div class="grid gap-3 sm:grid-cols-2">
+        <div class="entry-grid d-grid">
           <a href="../ru/energy/minimal-solar/" class="entry-card">
             <span class="eyebrow">Глава 02 · Энергия</span>
             <span class="entry-title">Минимальная солнечная установка</span>
@@ -117,7 +118,7 @@
           </div>
         </header>
         <p>Bootstrappers — справочник, который может жить в телефоне, путешествовать как книга и пережить своего автора. Прожить с ним полгода — начало. Цель — целая жизнь.</p>
-        <p class="origin-source">Впервые опубликовано в Nostr на блоке 962074 автором 0x43b9df...1e3d.</p>
+        <p class="origin-source"><a href="../ru/preface/">Читать предисловие полностью</a></p>
       </section>
 
       <section id="chapters" class="chapter-list" aria-labelledby="chapters-title">
@@ -130,7 +131,7 @@
       <div><p class="eyebrow">Глава 01</p><h3 id="shelter-title"><a href="../ru/shelter/">Укрытие <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Выбор места · Временные укрытия · Небольшие постройки</p>
-        
+
       </article>
 <article id="energy" class="chapter" aria-labelledby="energy-title">
         <header class="chapter-heading" data-share-url="../ru/energy/">
@@ -149,35 +150,35 @@
       <div><p class="eyebrow">Глава 03</p><h3 id="woodworking-title"><a href="../ru/woodworking/">Работа с деревом <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Ручные инструменты · Соединения · Скамьи, столы и стулья</p>
-        
+
       </article>
 <article id="clothing" class="chapter" aria-labelledby="clothing-title">
         <header class="chapter-heading" data-share-url="../ru/clothing/">
       <div><p class="eyebrow">Глава 04</p><h3 id="clothing-title"><a href="../ru/clothing/">Одежда <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Практичная одежда · Слои · Починка</p>
-        
+
       </article>
 <article id="mobility" class="chapter" aria-labelledby="mobility-title">
         <header class="chapter-heading" data-share-url="../ru/mobility/">
       <div><p class="eyebrow">Глава 05</p><h3 id="mobility-title"><a href="../ru/mobility/">Передвижение <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Велосипеды · Ремонт в пути · Багаж · Самодельный транспорт</p>
-        
+
       </article>
 <article id="heating" class="chapter" aria-labelledby="heating-title">
         <header class="chapter-heading" data-share-url="../ru/heating/">
       <div><p class="eyebrow">Глава 06</p><h3 id="heating-title"><a href="../ru/heating/">Отопление <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Как сохранить тепло · Кирпичные печи · Тепло в пути</p>
-        
+
       </article>
 <article id="brewing-alcohol" class="chapter" aria-labelledby="brewing-alcohol-title">
         <header class="chapter-heading" data-share-url="../ru/brewing-alcohol/">
       <div><p class="eyebrow">Глава 07</p><h3 id="brewing-alcohol-title"><a href="../ru/brewing-alcohol/">Производство алкоголя <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Брожение · Оборудование · Перегонка</p>
-        
+
       </article>
 <article id="computers" class="chapter" aria-labelledby="computers-title">
         <header class="chapter-heading" data-share-url="../ru/computers/">
@@ -196,35 +197,35 @@
       <div><p class="eyebrow">Глава 09</p><h3 id="eating-title"><a href="../ru/eating/">Питание <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Готовка в пути · Питательность · Запасы</p>
-        
+
       </article>
 <article id="communications" class="chapter" aria-labelledby="communications-title">
         <header class="chapter-heading" data-share-url="../ru/communications/">
       <div><p class="eyebrow">Глава 10</p><h3 id="communications-title"><a href="../ru/communications/">Связь <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Радио · Сообщения без Интернета · Как оставаться на связи</p>
-        
+
       </article>
 <article id="health" class="chapter" aria-labelledby="health-title">
         <header class="chapter-heading" data-share-url="../ru/health/">
       <div><p class="eyebrow">Глава 11</p><h3 id="health-title"><a href="../ru/health/">Здоровье <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Упражнения · Первая помощь · Философия · Медитация</p>
-        
+
       </article>
 <article id="money" class="chapter" aria-labelledby="money-title">
         <header class="chapter-heading" data-share-url="../ru/money/">
       <div><p class="eyebrow">Глава 12</p><h3 id="money-title"><a href="../ru/money/">Деньги <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Биткоин · Zcash · Сбережения и расходы</p>
-        
+
       </article>
 <article id="fun" class="chapter" aria-labelledby="fun-title">
         <header class="chapter-heading" data-share-url="../ru/fun/">
       <div><p class="eyebrow">Глава 13</p><h3 id="fun-title"><a href="../ru/fun/">Досуг <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Чтение · Journal of a Trapper · Запретные знания</p>
-        
+
       </article>
 <article id="knots" class="chapter" aria-labelledby="knots-title">
         <header class="chapter-heading" data-share-url="../ru/knots/">
@@ -240,28 +241,29 @@
       </article>
       </section>
 
+      <nav class="reading-nav" aria-label="Навигация по книге">
+        <a rel="next" href="preface/">
+          <span class="eyebrow">Далее <span aria-hidden="true">→</span></span>
+          <span class="reading-nav-title">Предисловие</span>
+        </a>
+      </nav>
     </main>
   </div>
 
   <footer class="site-footer">
     <div class="page-frame">
-      <div class="book-footer flex flex-wrap items-center justify-between gap-3">
+      <div class="book-footer d-flex flex-wrap align-items-center justify-content-between">
         <p>Люби жизнь и оставайся свободным.</p>
         <a class="eyebrow" href="#top">Наверх ↑</a>
       </div>
       <nav aria-label="Языки">
-        <p class="eyebrow">Языки</p>
-        <div class="language-group">
-    <p>Латиница</p>
-    <ul><li><a href="../" hreflang="en" lang="en">English</a></li>
-<li><a href="../es/" hreflang="es" lang="es">Español</a></li>
-<li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li>
-<li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li></ul>
-  </div>
-<div class="language-group">
-    <p>Кириллица</p>
-    <ul><li><a href="../ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li></ul>
-  </div>
+        <ul class="language-list">
+          <li><a href="../" hreflang="en" lang="en">English</a></li>
+          <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+        </ul>
       </nav>
     </div>
   </footer>
@@ -280,6 +282,6 @@
       <button type="submit" class="small-control">Готово</button>
     </form>
   </dialog>
-  <p class="sr-only" role="status" data-share-status></p>
+  <p class="visually-hidden" role="status" data-share-status></p>
 </body>
 </html>

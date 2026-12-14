@@ -7,7 +7,8 @@
   <meta name="theme-color" content="#f5f4ec">
   <title>A field guide to living free. — Bootstrappers</title>
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/guide.css">
+  <link rel="stylesheet" href="./assets/bootstrap-utilities-5.3.9.min.css?v=5">
+  <link rel="stylesheet" href="./assets/guide.css?v=5">
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="es" href="./es/">
   <link rel="alternate" hreflang="fr" href="./fr/">
@@ -18,12 +19,12 @@
 <body id="top">
   <a class="skip-link" href="#main">Skip to the guide</a>
   <header class="masthead">
-    <div class="page-frame flex items-center justify-between gap-4">
+    <div class="page-frame d-flex align-items-center justify-content-between gap-3">
       <a href="./" class="wordmark">
         <img src="./assets/mark.svg" width="30" height="30" alt="">
         Bootstrappers<span aria-hidden="true">.</span>
       </a>
-      <div class="flex items-center gap-5">
+      <div class="masthead-controls d-flex align-items-center">
         <span class="eyebrow masthead-label">The independent field guide</span>
         <button type="button" class="small-control print-control" data-print hidden>
           <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg>
@@ -38,7 +39,7 @@
       <details class="contents" open>
         <summary class="eyebrow">Contents<span aria-hidden="true"></span></summary>
         <nav aria-label="Contents">
-          <a href="./" class="rail-entry rail-preface" aria-current="page"><span class="folio" aria-hidden="true">↳</span>Preface</a><ol><li><a href="./shelter/" class="rail-entry "><span class="folio" aria-hidden="true">01</span>Shelter</a></li>
+          <a href="./preface/" class="rail-entry rail-preface is-cover-current"><span class="folio" aria-hidden="true">↳</span>Preface</a><ol><li><a href="./shelter/" class="rail-entry "><span class="folio" aria-hidden="true">01</span>Shelter</a></li>
 <li><a href="./energy/" class="rail-entry "><span class="folio" aria-hidden="true">02</span>Energy</a><a href="./energy/minimal-solar/" class="rail-entry rail-topic"><span class="folio" aria-hidden="true">↳</span>Minimal solar setup</a></li>
 <li><a href="./woodworking/" class="rail-entry "><span class="folio" aria-hidden="true">03</span>Woodworking</a></li>
 <li><a href="./clothing/" class="rail-entry "><span class="folio" aria-hidden="true">04</span>Clothing</a></li>
@@ -57,15 +58,15 @@
       <p class="rail-note eyebrow">Made to be carried.</p>
     </aside>
 
-    <main id="main" class="min-w-0" tabindex="-1">
-      
+    <main id="main" class="guide-main" tabindex="-1">
+
       <section id="preface" class="preface" aria-labelledby="cover-title">
         <div class="cover">
           <div class="cover-copy">
             <p class="eyebrow cover-label"><span></span> First edition <span class="cover-divider">/</span> In the making</p>
             <h1 id="cover-title">A field guide<br><em>to living free.</em></h1>
             <p class="cover-description">Shelter, power, food, and the skills to make a life on your own terms. A portable handbook for bootstrappers everywhere.</p>
-            <a class="start-button inline-flex items-center gap-3" href="./energy/minimal-solar/">Start reading <span aria-hidden="true">↗</span></a>
+            <a class="start-button d-inline-flex align-items-center" href="./energy/minimal-solar/">Start reading <span aria-hidden="true">↗</span></a>
           </div>
           <div class="cover-art" aria-hidden="true">
             <svg viewBox="0 0 390 370" fill="none">
@@ -95,7 +96,7 @@
       <section class="first-steps" aria-labelledby="first-steps-title">
         <div class="section-kicker eyebrow"><span>01 / The starting point</span><span></span></div>
         <h2 id="first-steps-title">Start with the essentials.</h2>
-        <div class="grid gap-3 sm:grid-cols-2">
+        <div class="entry-grid d-grid">
           <a href="./energy/minimal-solar/" class="entry-card">
             <span class="eyebrow">Chapter 02 · Energy</span>
             <span class="entry-title">Minimal solar setup</span>
@@ -117,7 +118,7 @@
           </div>
         </header>
         <p>Bootstrappers is a guide that can live on a phone, travel as a book, and outlast its author. Six months of living by it is a starting point. A lifetime is the goal.</p>
-        <p class="origin-source">Originally published on Nostr at block 962074 by 0x43b9df...1e3d.</p>
+        <p class="origin-source"><a href="./preface/">Read the full preface</a></p>
       </section>
 
       <section id="chapters" class="chapter-list" aria-labelledby="chapters-title">
@@ -130,7 +131,7 @@
       <div><p class="eyebrow">Chapter 01</p><h3 id="shelter-title"><a href="./shelter/">Shelter <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Site choice · Temporary shelter · Small structures</p>
-        
+
       </article>
 <article id="energy" class="chapter" aria-labelledby="energy-title">
         <header class="chapter-heading" data-share-url="./energy/">
@@ -149,35 +150,35 @@
       <div><p class="eyebrow">Chapter 03</p><h3 id="woodworking-title"><a href="./woodworking/">Woodworking <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Hand tools · Joinery · Benches, tables, and chairs</p>
-        
+
       </article>
 <article id="clothing" class="chapter" aria-labelledby="clothing-title">
         <header class="chapter-heading" data-share-url="./clothing/">
       <div><p class="eyebrow">Chapter 04</p><h3 id="clothing-title"><a href="./clothing/">Clothing <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Practical clothes · Layers · Mending and repair</p>
-        
+
       </article>
 <article id="mobility" class="chapter" aria-labelledby="mobility-title">
         <header class="chapter-heading" data-share-url="./mobility/">
       <div><p class="eyebrow">Chapter 05</p><h3 id="mobility-title"><a href="./mobility/">Mobility <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Bicycles · Field repairs · Carrying gear · DIY transportation</p>
-        
+
       </article>
 <article id="heating" class="chapter" aria-labelledby="heating-title">
         <header class="chapter-heading" data-share-url="./heating/">
       <div><p class="eyebrow">Chapter 06</p><h3 id="heating-title"><a href="./heating/">Heating <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Keeping heat in · Masonry stoves · Warmth on the road</p>
-        
+
       </article>
 <article id="brewing-alcohol" class="chapter" aria-labelledby="brewing-alcohol-title">
         <header class="chapter-heading" data-share-url="./brewing-alcohol/">
       <div><p class="eyebrow">Chapter 07</p><h3 id="brewing-alcohol-title"><a href="./brewing-alcohol/">Brewing alcohol <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Fermentation · Brewing equipment · Distillation</p>
-        
+
       </article>
 <article id="computers" class="chapter" aria-labelledby="computers-title">
         <header class="chapter-heading" data-share-url="./computers/">
@@ -196,35 +197,35 @@
       <div><p class="eyebrow">Chapter 09</p><h3 id="eating-title"><a href="./eating/">Eating <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Cooking on the road · Nutrition · Pantry basics</p>
-        
+
       </article>
 <article id="communications" class="chapter" aria-labelledby="communications-title">
         <header class="chapter-heading" data-share-url="./communications/">
       <div><p class="eyebrow">Chapter 10</p><h3 id="communications-title"><a href="./communications/">Communications <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Radio · Offline messaging · Keeping in touch</p>
-        
+
       </article>
 <article id="health" class="chapter" aria-labelledby="health-title">
         <header class="chapter-heading" data-share-url="./health/">
       <div><p class="eyebrow">Chapter 11</p><h3 id="health-title"><a href="./health/">Health <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Exercise · First aid · Philosophy · Meditation</p>
-        
+
       </article>
 <article id="money" class="chapter" aria-labelledby="money-title">
         <header class="chapter-heading" data-share-url="./money/">
       <div><p class="eyebrow">Chapter 12</p><h3 id="money-title"><a href="./money/">Money <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Bitcoin · Zcash · Saving and spending</p>
-        
+
       </article>
 <article id="fun" class="chapter" aria-labelledby="fun-title">
         <header class="chapter-heading" data-share-url="./fun/">
       <div><p class="eyebrow">Chapter 13</p><h3 id="fun-title"><a href="./fun/">Fun <span aria-hidden="true">↗</span></a></h3></div>
     </header>
         <p>Reading list · Journal of a Trapper · Forbidden knowledge</p>
-        
+
       </article>
 <article id="knots" class="chapter" aria-labelledby="knots-title">
         <header class="chapter-heading" data-share-url="./knots/">
@@ -240,28 +241,29 @@
       </article>
       </section>
 
+      <nav class="reading-nav" aria-label="Book navigation">
+        <a rel="next" href="preface/">
+          <span class="eyebrow">Next <span aria-hidden="true">→</span></span>
+          <span class="reading-nav-title">Preface</span>
+        </a>
+      </nav>
     </main>
   </div>
 
   <footer class="site-footer">
     <div class="page-frame">
-      <div class="book-footer flex flex-wrap items-center justify-between gap-3">
+      <div class="book-footer d-flex flex-wrap align-items-center justify-content-between">
         <p>Love life and stay free.</p>
         <a class="eyebrow" href="#top">Back to top ↑</a>
       </div>
       <nav aria-label="Languages">
-        <p class="eyebrow">Languages</p>
-        <div class="language-group">
-    <p>Latin</p>
-    <ul><li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li>
-<li><a href="./es/" hreflang="es" lang="es">Español</a></li>
-<li><a href="./fr/" hreflang="fr" lang="fr">Français</a></li>
-<li><a href="./pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li></ul>
-  </div>
-<div class="language-group">
-    <p>Cyrillic</p>
-    <ul><li><a href="./ru/" hreflang="ru" lang="ru">Русский</a></li></ul>
-  </div>
+        <ul class="language-list">
+          <li><a href="./" hreflang="en" lang="en" aria-current="page">English</a></li>
+          <li><a href="./es/" hreflang="es" lang="es">Español</a></li>
+          <li><a href="./fr/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="./pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="./ru/" hreflang="ru" lang="ru">Русский</a></li>
+        </ul>
       </nav>
     </div>
   </footer>
@@ -280,6 +282,6 @@
       <button type="submit" class="small-control">Done</button>
     </form>
   </dialog>
-  <p class="sr-only" role="status" data-share-status></p>
+  <p class="visually-hidden" role="status" data-share-status></p>
 </body>
 </html>

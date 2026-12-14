@@ -7,7 +7,8 @@
   <meta name="theme-color" content="#f5f4ec">
   <title>Одежда — Bootstrappers</title>
   <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/guide.css">
+  <link rel="stylesheet" href="../../assets/bootstrap-utilities-5.3.9.min.css?v=5">
+  <link rel="stylesheet" href="../../assets/guide.css?v=5">
   <link rel="alternate" hreflang="en" href="../../clothing/">
   <link rel="alternate" hreflang="es" href="../../es/clothing/">
   <link rel="alternate" hreflang="fr" href="../../fr/clothing/">
@@ -18,12 +19,12 @@
 <body id="top">
   <a class="skip-link" href="#main">Перейти к руководству</a>
   <header class="masthead">
-    <div class="page-frame flex items-center justify-between gap-4">
+    <div class="page-frame d-flex align-items-center justify-content-between gap-3">
       <a href="../../ru/" class="wordmark">
         <img src="../../assets/mark.svg" width="30" height="30" alt="">
         Bootstrappers<span aria-hidden="true">.</span>
       </a>
-      <div class="flex items-center gap-5">
+      <div class="masthead-controls d-flex align-items-center">
         <span class="eyebrow masthead-label">Независимый полевой справочник</span>
         <button type="button" class="small-control print-control" data-print hidden>
           <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg>
@@ -38,7 +39,7 @@
       <details class="contents" open>
         <summary class="eyebrow">Оглавление<span aria-hidden="true"></span></summary>
         <nav aria-label="Оглавление">
-          <a href="../../ru/" class="rail-entry rail-preface"><span class="folio" aria-hidden="true">↳</span>Предисловие</a><ol><li><a href="../../ru/shelter/" class="rail-entry "><span class="folio" aria-hidden="true">01</span>Укрытие</a></li>
+          <a href="../../ru/preface/" class="rail-entry rail-preface"><span class="folio" aria-hidden="true">↳</span>Предисловие</a><ol><li><a href="../../ru/shelter/" class="rail-entry "><span class="folio" aria-hidden="true">01</span>Укрытие</a></li>
 <li><a href="../../ru/energy/" class="rail-entry "><span class="folio" aria-hidden="true">02</span>Энергия</a><a href="../../ru/energy/minimal-solar/" class="rail-entry rail-topic"><span class="folio" aria-hidden="true">↳</span>Минимальная солнечная установка</a></li>
 <li><a href="../../ru/woodworking/" class="rail-entry "><span class="folio" aria-hidden="true">03</span>Работа с деревом</a></li>
 <li><a href="../../ru/clothing/" class="rail-entry " aria-current="page"><span class="folio" aria-hidden="true">04</span>Одежда</a></li>
@@ -57,10 +58,10 @@
       <p class="rail-note eyebrow">Всегда под рукой.</p>
     </aside>
 
-    <main id="main" class="min-w-0" tabindex="-1">
+    <main id="main" class="guide-main" tabindex="-1">
       <nav class="breadcrumbs" aria-label="Вы здесь"><ol>
       <li><a href="../../ru/">Предисловие</a></li>
-      
+
       <li aria-current="page">Одежда</li>
     </ol></nav>
     <article class="reading-page" id="clothing" aria-labelledby="page-title">
@@ -70,28 +71,33 @@
       <p class="reading-lead">Практичная одежда · Слои · Починка</p>
       <p class="eyebrow outline-note">План главы</p>
     </article>
+      <nav class="reading-nav" aria-label="Навигация по книге">
+        <a rel="prev" href="../woodworking/">
+          <span class="eyebrow"><span aria-hidden="true">←</span> Назад</span>
+          <span class="reading-nav-title">Работа с деревом</span>
+        </a>
+        <a rel="next" href="../mobility/">
+          <span class="eyebrow">Далее <span aria-hidden="true">→</span></span>
+          <span class="reading-nav-title">Передвижение</span>
+        </a>
+      </nav>
     </main>
   </div>
 
   <footer class="site-footer">
     <div class="page-frame">
-      <div class="book-footer flex flex-wrap items-center justify-between gap-3">
+      <div class="book-footer d-flex flex-wrap align-items-center justify-content-between">
         <p>Люби жизнь и оставайся свободным.</p>
         <a class="eyebrow" href="#top">Наверх ↑</a>
       </div>
       <nav aria-label="Языки">
-        <p class="eyebrow">Языки</p>
-        <div class="language-group">
-    <p>Латиница</p>
-    <ul><li><a href="../../clothing/" hreflang="en" lang="en">English</a></li>
-<li><a href="../../es/clothing/" hreflang="es" lang="es">Español</a></li>
-<li><a href="../../fr/clothing/" hreflang="fr" lang="fr">Français</a></li>
-<li><a href="../../pt-br/clothing/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li></ul>
-  </div>
-<div class="language-group">
-    <p>Кириллица</p>
-    <ul><li><a href="../../ru/clothing/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li></ul>
-  </div>
+        <ul class="language-list">
+          <li><a href="../../clothing/" hreflang="en" lang="en">English</a></li>
+          <li><a href="../../es/clothing/" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../../fr/clothing/" hreflang="fr" lang="fr">Français</a></li>
+          <li><a href="../../pt-br/clothing/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../../ru/clothing/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+        </ul>
       </nav>
     </div>
   </footer>
@@ -110,6 +116,6 @@
       <button type="submit" class="small-control">Готово</button>
     </form>
   </dialog>
-  <p class="sr-only" role="status" data-share-status></p>
+  <p class="visually-hidden" role="status" data-share-status></p>
 </body>
 </html>
