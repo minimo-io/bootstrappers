@@ -12,7 +12,7 @@ Bootstrappers is a field guide for living free. It should read like a book, open
 
 ## Book structure
 
-The cover links to the full preface at `/preface/`, the table of contents follows numbered book order, and the cover’s **Start reading** link points to **Energy → Minimal solar setup** as the first practical entry. On narrow screens, JavaScript folds the contents into a disclosure; without JavaScript the contents remain visible.
+The table of contents follows numbered book order, and the cover’s **Start reading** link opens the preface, the guide’s first reading page. On narrow screens, JavaScript folds the contents into a disclosure; without JavaScript the contents remain visible.
 
 Previous and Next links follow the table of contents from cover to preface to chapters. A topic follows its chapter landing page and precedes the next chapter. The links stay in the reader’s current language and are hidden in print.
 
